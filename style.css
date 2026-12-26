@@ -1,0 +1,6 @@
+body { font: 17px/1.6 system-ui, -apple-system, sans-serif; max-width: 640px; margin: 0 auto; padding: 24px; color: #fff3dc; background: #1b1740; }
+h1, h2 { color: #ffc76b; }
+a { color: #b9a8ff; }
+.lantern { font-size: 40px; }
+nav a { margin-right: 16px; }
+footer { margin-top: 40px; font-size: 14px; opacity: .8; }
